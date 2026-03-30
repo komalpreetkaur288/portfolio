@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>komal-portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(4, 4, 37);
+            color: white;
+            font-family: 'Times New Roman', Times, serif
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: rgb(14, 14, 63);
+
+            height: 97px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: rgb(55, 55, 92);
+            font-size: 1.2rem;
+        }
+
+        .left {
+            font-size: 1.5rem;
+            font-weight: bold;
+
+        }
+
+        h1 {
+            display: block;
+            font-size: 2em;
+            margin-block-start: 0.67em;
+            margin-block-end: 0.67em;
+            margin-inline-start: 0px;
+            margin-inline-end: 0px;
+            font-weight: 100
+        }
+
+        main hr {
+            border: 0;
+            background-color: rgb(177, 105, 195);
+            height: 1.2px;
+            margin: 40px 84px;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 110px 0;
+        }
+
+        .firstSection div {
+            width: 30%;
+
+        }
+
+        .leftSection {
+
+            font-size: 1.7rem;
+        }
+
+        .leftSection .btn {
+            padding: 10px;
+            background: #1e2167;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 10px;
+        }
+
+        .leftSection .buttons {
+            padding: 50px 0;
+        }
+
+        .rightSection img {
+            width: 70%;
+            margin: 50px 0;
+
+        }
+
+        .purple {
+            color: rgb(169, 102, 228)
+        }
+
+        #element {
+            color: rgb(169, 102, 228)
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 80vh;
+        }
+
+        .secondSection h1 {
+            font-size: 1.9rem;
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        .secondSection .box {
+            background-color: white;
+            width: 77vw;
+            height: 2px;
+            margin: 40px 0;
+            display: flex;
+        }
+
+        .secondSection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 100px;
+        }
+
+        .image-top {
+            width: 23px;
+            position: relative;
+            top: -30px;
+            left: -9px;
+        }
+
+        .vertical-title {
+            position: relative;
+            top: 85px;
+            width: 190px;
+
+        }
+
+        .vertical-desc {
+            position: relative;
+            top: 90px;
+            color: gray;
+            width: 170px;
+            font-size: 10px;
+
+
+        }
+
+        footer {
+
+            background-color: rgb(4, 4, 37);
+
+
+        }
+
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+        }
+
+        .footer ul {
+            list-style-type: style none;
+        }
+
+        footer .footer-rights {
+            text-align: center;
+            color: gray;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Komalpreet Kaur</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                    <li><a href="/">GitHub</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, My Name Is<span class="purple"> Komalpreet Kaur</span>
+                <div></div>
+
+                <span id="element"></span>
+
+                <!-- <div class="buttons">
+                    <button class="btn">Download Resume</button><br>
+                   
+                </div> -->
+
+            </div>
+            <div class="rightSection">
+                <img src="img.png" alt="">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Education</h1>
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="edu.png" alt="">
+                    <div class="vertical-title">
+                        BCA
+                    </div>
+                    <div class="vertical-desc">
+                        Bibi Sharan Kaur Khalsa College,Sri Chamkaur Sahib.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="edu.png" alt="">
+                    <div class="vertical-title">
+                        MCA
+                    </div>
+                    <div class="vertical-desc">
+                        Mata Gujri College ,Fatehgarh Sahib.
+                    </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>komal-portfolio</h3>
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li> Home</li>
+
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul>
+                    <li>About Us</li>
+
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul>
+                    <li>Contact Me</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-rights">
+            Copyright &#169; www.komalportfolio.com | All rights reserved
+        </div>
+
+
+    </footer>
+
+    <!-- Load library from the CDN -->
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['AI-ML Developer', 'Web Developer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+
+</html>
